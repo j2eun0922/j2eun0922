@@ -2,12 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Ji-eun%20Kim&fontSize=70&animation=fadeIn" />
 </div>
 
-<div align="center">
-  <h3>나를 수치로 증명하는 백엔드 개발자</h3>
-  <p>대용량 데이터 조회 성능 <b>99.8% 단축</b> 경험 (335ms → 0.59ms)</p>
-  <p>논리적 근거와 트레이드 오프를 고민하며 협업합니다.</p>
-</div>
-
 <br>
 
 <h3 align="center">✨ Tech Stack ✨</h3>
@@ -39,7 +33,6 @@
 <div align="center">
   <img src="https://img.shields.io/badge/git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" />&nbsp
   <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" />&nbsp
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" />
 </div>
 
@@ -54,7 +47,3 @@
 
 <br>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=j2eun0922&show_icons=true&theme=dark" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=j2eun0922&layout=compact&theme=dark" />
-</div>
